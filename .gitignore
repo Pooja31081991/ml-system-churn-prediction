@@ -1,0 +1,6 @@
+*/_pycache_
+venv/
+.coverage
+.pytest_cache
+.git/
+htmlcov/
