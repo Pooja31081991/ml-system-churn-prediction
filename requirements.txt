@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+joblib
+fastapi
+uvicorn
+pydantic
+matplotlib
+seaborn
+requests
+httpsx2
+fastapi
+starlette
+pytest
+pytest-cov
